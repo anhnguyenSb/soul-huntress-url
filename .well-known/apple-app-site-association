@@ -1,0 +1,31 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "77JFGHGK85.com.pantheraplay.soulhuntress"
+        ],
+        "components": [
+          {
+            "/": "*",
+            "comment": "Match domain root"
+          },
+          {
+            "/": "/soul-huntress-url/*",
+            "comment": "Match everything under /soul-huntress-url/"
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "77JFGHGK85.com.pantheraplay.soulhuntress"
+    ]
+  },
+  "appclips": {
+    "apps": [
+      "77JFGHGK85.com.pantheraplay.soulhuntress"
+    ]
+  }
+}
